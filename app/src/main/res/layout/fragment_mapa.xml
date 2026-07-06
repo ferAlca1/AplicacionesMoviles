@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <org.osmdroid.views.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Botón para centrar en la ubicación actual -->
+    <ImageButton
+        android:id="@+id/btnCentrarUbicacion"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="16dp"
+        android:layout_gravity="bottom|end"
+        android:src="@android:drawable/ic_menu_compass"
+        android:background="@drawable/boton_mapa"
+        android:contentDescription="Centrar ubicación" />
+
+    <!-- TextView para mostrar información -->
+    <TextView
+        android:id="@+id/tvInfoMapa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:padding="12dp"
+        android:background="@android:color/white"
+        android:text="Sedes cercanas"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:elevation="4dp" />
+
+</FrameLayout>

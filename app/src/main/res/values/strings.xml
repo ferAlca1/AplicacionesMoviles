@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">GeoTask Solutions</string>
+    <string name="osmdroid_data_dir">osmdroid</string>
+
+    <!-- Mensajes -->
+    <string name="marcar_entrada">Marcar Entrada</string>
+    <string name="marcar_salida">Marcar Salida</string>
+    <string name="ver_historial">Ver Historial</string>
+    <string name="ver_mapa">Ver Mapa de Sedes</string>
+    <string name="mensaje_ubicacion">Se necesitan permisos de ubicación</string>
+    <string name="mensaje_gps">No se pudo obtener la ubicación. Activa el GPS.</string>
+    <string name="mensaje_fuera_radio">Estás fuera del radio permitido</string>
+    <string name="mensaje_asistencia_ok">Asistencia registrada correctamente</string>
+    <string name="mensaje_error">Error al registrar asistencia</string>
+</resources>

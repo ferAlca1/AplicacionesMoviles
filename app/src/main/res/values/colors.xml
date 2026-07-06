@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="colorPrimary">#1A237E</color>        <!-- Azul oscuro -->
+    <color name="colorPrimaryDark">#0D1445</color>    <!-- Azul más oscuro -->
+    <color name="colorAccent">#FF6F00</color>         <!-- Naranja/ámbar para botones -->
+
+    <!-- Colores secundarios -->
+    <color name="colorPrimaryLight">#3949AB</color>
+    <color name="colorAccentLight">#FFB300</color>
+
+    <!-- Colores de fondo -->
+    <color name="backgroundLight">#F5F7FA</color>
+    <color name="cardBackground">#FFFFFF</color>
+
+    <!-- Colores de texto -->
+    <color name="textPrimary">#1A237E</color>
+    <color name="textSecondary">#546E7A</color>
+    <color name="textHint">#B0BEC5</color>
+
+    <!-- Colores de estado -->
+    <color name="success">#43A047</color>
+    <color name="error">#E53935</color>
+    <color name="warning">#FB8C00</color>
+
+    <!-- Colores por defecto (no eliminar) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
